@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard | Patna City Cab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/admin.css" />
+  </head>
+  <body class="dashboard-body">
+    <header class="dashboard-header">
+      <div class="dashboard-container header-flex">
+        <div>
+          <p class="small">Patna City Cab</p>
+          <h1>Admin Dashboard</h1>
+        </div>
+        <div class="header-actions">
+          <span id="adminName" class="admin-name"></span>
+          <button id="logoutBtn" class="btn-secondary">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="dashboard-main dashboard-container">
+      <section class="stats-grid">
+        <article class="stat-card">
+          <p>Total Bookings</p>
+          <h2 id="totalBookings">0</h2>
+        </article>
+        <article class="stat-card">
+          <p>Pending</p>
+          <h2 id="pendingBookings">0</h2>
+        </article>
+        <article class="stat-card">
+          <p>Confirmed</p>
+          <h2 id="confirmedBookings">0</h2>
+        </article>
+        <article class="stat-card">
+          <p>Completed</p>
+          <h2 id="completedBookings">0</h2>
+        </article>
+      </section>
+
+      <section class="table-card">
+        <div class="table-head">
+          <h3>All Booking Requests</h3>
+          <button id="refreshBtn" class="btn-secondary">Refresh</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Customer</th>
+                <th>Phone</th>
+                <th>Trip</th>
+                <th>Date & Time</th>
+                <th>Cab</th>
+                <th>Pax</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="bookingsTableBody"></tbody>
+          </table>
+        </div>
+        <p id="dashboardMessage" class="form-message"></p>
+      </section>
+    </main>
+
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/admin-dashboard.js"></script>
+  </body>
+</html>

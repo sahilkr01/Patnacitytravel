@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Login | Patna City Cab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/admin.css" />
+  </head>
+  <body class="admin-body">
+    <main class="auth-layout">
+      <section class="auth-card">
+        <h1>Admin Login</h1>
+        <p>Sign in to manage bookings and view service dashboard.</p>
+        <form id="loginForm" class="auth-form">
+          <label>
+            Email
+            <input type="email" id="email" placeholder="admin@patnacabs.com" required />
+          </label>
+          <label>
+            Password
+            <input type="password" id="password" placeholder="Enter password" required />
+          </label>
+          <button type="submit" class="btn-primary">Login</button>
+          <p class="hint">Default login: admin@patnacabs.com / Admin@123</p>
+          <p id="loginMessage" class="form-message"></p>
+        </form>
+        <a href="../index.html" class="back-link">Back to website</a>
+      </section>
+    </main>
+
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/admin-login.js"></script>
+  </body>
+</html>

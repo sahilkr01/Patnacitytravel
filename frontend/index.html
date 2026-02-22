@@ -1,0 +1,194 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patna City Cab | Trusted Travel Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav-wrap">
+        <a href="#" class="logo">
+          <span class="logo-mark">PC</span>
+          <span class="logo-copy">Patna <span>CityCab</span></span>
+        </a>
+        <nav class="nav">
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#booking" class="nav-link">Book Now</a>
+          <a href="./admin/login.html" class="nav-link admin-link">Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="pill">24x7 Cab Service in Patna</p>
+            <h1>Fast, Safe and Affordable Rides Across Patna</h1>
+            <p class="hero-copy">
+              Airport pickups, railway transfers, local city rides, and outstation trips with professional drivers.
+              Book in less than one minute.
+            </p>
+            <a href="#booking" class="btn-primary">Book Your Cab</a>
+          </div>
+          <div class="hero-media">
+            <img src="./assets/images/india-taxi.jpg" alt="Yellow taxi in city traffic" loading="eager" />
+            <ul class="hero-overlay">
+              <li>Verified drivers and sanitized cabs</li>
+              <li>Transparent pricing with no hidden fees</li>
+              <li>On-time arrival guarantee</li>
+              <li>Dedicated support for every ride</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="container">
+          <h2 class="section-title">Our Travel Services</h2>
+          <div class="cards">
+            <article class="card">
+              <div class="card-image">
+                <img src="./assets/images/traffic-kolkata.jpg" alt="City road for local cab rides" loading="lazy" />
+              </div>
+              <h3>Local Patna Rides</h3>
+              <p>Comfortable rides for office, shopping, and personal visits within city limits.</p>
+            </article>
+            <article class="card">
+              <div class="card-image">
+                <img src="./assets/images/patna-airport.jpg" alt="Patna airport terminal for cab pickup" loading="lazy" />
+              </div>
+              <h3>Airport Transfers</h3>
+              <p>Reliable pickups and drop-offs to Jay Prakash Narayan International Airport.</p>
+            </article>
+            <article class="card">
+              <div class="card-image">
+                <img src="./assets/images/india-taxi.jpg" alt="Cab near railway transfer route" loading="lazy" />
+              </div>
+              <h3>Railway Station Pickup</h3>
+              <p>Quick transfers from Patna Junction, Rajendra Nagar Terminal, and nearby stations.</p>
+            </article>
+            <article class="card">
+              <div class="card-image">
+                <img src="./assets/images/traffic-kolkata.jpg" alt="Road trip route for outstation travel" loading="lazy" />
+              </div>
+              <h3>Outstation Trips</h3>
+              <p>Book round-trip and one-way outstation cabs to nearby destinations across Bihar.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="container about-grid">
+          <div>
+            <h2 class="section-title">Built for Patna Travelers</h2>
+            <p>
+              Patna City Cab is focused on safe and smooth city mobility. From solo travel to family group rides, our
+              fleet and drivers are ready round the clock.
+            </p>
+            <p>
+              Use the booking form below to submit your ride details. Our team confirms bookings quickly through phone.
+            </p>
+          </div>
+          <div class="about-side">
+            <div class="about-visual">
+              <img src="./assets/images/patna-airport.jpg" alt="Patna airport area served by our cabs" loading="lazy" />
+            </div>
+            <div class="about-highlights">
+              <div>
+                <h4>5000+</h4>
+                <p>Happy customers</p>
+              </div>
+              <div>
+                <h4>24/7</h4>
+                <p>Live support team</p>
+              </div>
+              <div>
+                <h4>100%</h4>
+                <p>Patna service coverage</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking" id="booking">
+        <div class="container booking-wrap">
+          <div class="booking-intro">
+            <h2 class="section-title">Book a Cab</h2>
+            <p>Fill in your ride details and our operations team will confirm your booking shortly.</p>
+          </div>
+          <form id="bookingForm" class="booking-form">
+            <div class="form-grid">
+              <label>
+                Full Name
+                <input type="text" id="customerName" required />
+              </label>
+              <label>
+                Phone Number
+                <input type="tel" id="phone" required />
+              </label>
+              <label>
+                Pickup Location
+                <input type="text" id="pickupLocation" required />
+              </label>
+              <label>
+                Drop Location
+                <input type="text" id="dropLocation" required />
+              </label>
+              <label>
+                Pickup Date
+                <input type="date" id="pickupDate" required />
+              </label>
+              <label>
+                Pickup Time
+                <input type="time" id="pickupTime" required />
+              </label>
+              <label>
+                Cab Type
+                <select id="cabType" required>
+                  <option value="">Select</option>
+                  <option value="Sedan">Sedan</option>
+                  <option value="SUV">SUV</option>
+                  <option value="Prime SUV">Prime SUV</option>
+                  <option value="Tempo Traveller">Tempo Traveller</option>
+                </select>
+              </label>
+              <label>
+                Passengers
+                <input type="number" id="passengers" min="1" max="20" required />
+              </label>
+            </div>
+            <label>
+              Special Note
+              <textarea id="specialNote" rows="4" placeholder="Optional"></textarea>
+            </label>
+            <button type="submit" class="btn-primary">Submit Booking</button>
+            <p id="bookingMessage" class="form-message"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-wrap">
+        <p>&copy; 2026 Patna City Cab. All rights reserved.</p>
+        <p>Call: +91 98765 43210</p>
+      </div>
+    </footer>
+
+    <script src="./assets/js/config.js"></script>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
+
